@@ -1,0 +1,19 @@
+services:
+  # Backend API
+  - type: web
+    name: bfhl-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: PORT
+        value: 3000
+
+  # Frontend (static)
+  - type: web
+    name: bfhl-frontend
+    runtime: static
+    rootDir: frontend/public
+    buildCommand: echo "Static site, no build needed"
+    staticPublishPath: .

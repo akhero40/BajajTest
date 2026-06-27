@@ -1,0 +1,9 @@
+{
+  "name": "bfhl-challenge",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "cd backend && node index.js",
+    "dev": "cd backend && node index.js"
+  }
+}
